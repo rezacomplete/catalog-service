@@ -1,4 +1,4 @@
-# AddressBook
+# catalog-service
 
 Simple Spring Boot application that manages books.
 
